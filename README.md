@@ -26,6 +26,8 @@ An ESP32-based environmental monitoring system that tracks real-time Ultraviolet
     │
     └── images/                 # Proof of work and database structure
         ├── prototype_image.jpg
+        ├── wiring_image.jpg
+        ├── google_sheets_image.jpg
         └── firebase_database_image.png
 
 ## 🛠️ Hardware & Pin Mapping
